@@ -1,0 +1,29 @@
+{
+  "exported_at_utc": "2026-04-15T08:38:35.227899+00:00",
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.12.1",
+  "class_count": 12,
+  "class_names": [
+    "battery",
+    "biological",
+    "brown-glass",
+    "cardboard",
+    "clothes",
+    "green-glass",
+    "metal",
+    "paper",
+    "plastic",
+    "shoes",
+    "trash",
+    "white-glass"
+  ],
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "weights_file": "garbage_weights.weights.h5",
+  "portable_model_file": "garbage_classifier_inference.keras",
+  "verification_max_abs_diff": 0.0,
+  "notes": "This portable .keras file was rebuilt from the verified weights-only artifact."
+}

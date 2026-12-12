@@ -1,0 +1,17 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+tf_env/
+
+# Local training data and checkpoints
+dataset/garbage_classification/
+artifacts/garbage_weights.weights.h5
+artifacts/best_checkpoint.weights.h5
+
+# Local settings and common operating-system files
+.env
+.env.*
+.DS_Store
+Thumbs.db

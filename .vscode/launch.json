@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Garbage Classifier App",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/garbage_classifier_app.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "Verify Project",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/verify_project.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    },
+    {
+      "name": "Export Inference Model",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/export_inference_model.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": true
+    }
+  ]
+}
