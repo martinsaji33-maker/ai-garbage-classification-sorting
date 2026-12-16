@@ -15,3 +15,11 @@ artifacts/best_checkpoint.weights.h5
 .env.*
 .DS_Store
 Thumbs.db
+
+# Personal presentation notes are kept locally, not in the source repository
+DEMO_SCRIPT.md
+GITHUB_UPLOAD_GUIDE.md
+IPR_VIVA_NOTES.md
+PROJECT_SYNOPSIS.md
+PROTOTYPE_EXPLANATION_3_TO_4_MIN.md
+VIVA_PRESENTATION_POINTS.md

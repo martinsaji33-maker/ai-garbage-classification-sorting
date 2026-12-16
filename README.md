@@ -18,7 +18,6 @@ A desktop prototype that classifies one garbage item from an image or webcam fra
 - `verify_project.py` - checks the inference model and, when available, training weights and dataset counts.
 - `artifacts/garbage_classifier_inference.keras` - portable model used by the app.
 - `artifacts/class_names.json` - output label order for the model.
-- `IPR_VIVA_NOTES.md`, `PROJECT_SYNOPSIS.md`, `VIVA_PRESENTATION_POINTS.md`, `DEMO_SCRIPT.md`, and `PROTOTYPE_EXPLANATION_3_TO_4_MIN.md` - presentation materials.
 
 ## Setup On Windows
 
@@ -80,27 +79,6 @@ Training saves the model and weights in `artifacts/`. The weights and dataset ar
 ```
 
 The portable model is checked even when the training dataset and weights are not present. Dataset counts and a comparison against training weights are shown when those local files are available.
-
-## Dataset Counts In The Local Training Copy
-
-The copy used during development had 15,515 images. Counts can differ from another download or dataset revision.
-
-| Class | Images |
-| --- | ---: |
-| battery | 945 |
-| biological | 985 |
-| brown-glass | 607 |
-| cardboard | 891 |
-| clothes | 5,325 |
-| green-glass | 629 |
-| metal | 769 |
-| paper | 1,050 |
-| plastic | 865 |
-| shoes | 1,977 |
-| trash | 697 |
-| white-glass | 775 |
-
-The data is imbalanced, especially for clothes. No independent test-set accuracy is claimed in this repository; validation accuracy alone should not be presented as test accuracy.
 
 ## Model And Limitations
 
